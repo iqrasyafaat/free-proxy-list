@@ -17,7 +17,7 @@ API = "https://router.dahono.com/api/proxy/free"
 PAUSE_S = 2.2
 MAX_PAGES = 200
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-UA = "dahono-free-proxy-list/1.0 (+https://github.com/Dahono-com/free-proxy-list)"
+UA = "dahono-free-proxy-list/1.0 (+https://github.com/iqrasyafaat/free-proxy-list)"
 
 
 def fetch(page):
